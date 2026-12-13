@@ -58,9 +58,6 @@ Vizede teslim edilen ilk sürüm `vize/` klasöründe saklanıyor: https://ozgul
 
 🎬 **Vize sunum videosu:** https://www.youtube.com/watch?v=S6DHLm4jcbs
 
-## Yapay zekâ kullanımı
-HTML, CSS, JavaScript ve Colab kodları ChatGPT ve Claude desteğiyle geliştirildi; tasarım kararları ve içerik seçimleri proje sürecinde tarafımdan verildi.
-
 ## Teknolojiler
 HTML · CSS · JavaScript · Wikipedia REST API · Python (Google Colab)
 
